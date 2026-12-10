@@ -17,7 +17,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.0",
     "prettier": "^3.10.2",
     "turbo": "^2.11.14",
     "vitest": "^5.1.2"
