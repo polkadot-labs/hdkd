@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.35](https://github.com/polkadot-labs/hdkd/compare/hdkd-helpers-v0.0.34...hdkd-helpers-v0.0.35) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump @noble/hashes from 2.4.0 to 2.5.0 ([#1104](https://github.com/polkadot-labs/hdkd/issues/1104)) ([cd2a56b](https://github.com/polkadot-labs/hdkd/commit/cd2a56bfc8c2f6c5f8dc1ee8aa64e5d994f5f6e4))
+
 ## [0.0.34](https://github.com/polkadot-labs/hdkd/compare/hdkd-helpers-v0.0.33...hdkd-helpers-v0.0.34) (2026-09-06)
 
 
