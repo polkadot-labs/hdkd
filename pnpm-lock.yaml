@@ -33,8 +33,8 @@ importers:
         specifier: ^2.4.0
         version: 2.4.0
       '@noble/hashes':
-        specifier: ^2.4.0
-        version: 2.4.0
+        specifier: ^2.5.0
+        version: 2.5.0
       '@polkadot-labs/hdkd':
         specifier: workspace:*
         version: link:../../packages/hdkd
@@ -61,8 +61,8 @@ importers:
   examples/vite:
     dependencies:
       '@noble/hashes':
-        specifier: ^2.4.0
-        version: 2.4.0
+        specifier: ^2.5.0
+        version: 2.5.0
       '@polkadot-labs/hdkd':
         specifier: workspace:*
         version: link:../../packages/hdkd
@@ -129,8 +129,8 @@ importers:
         specifier: ^2.4.0
         version: 2.4.0
       '@noble/hashes':
-        specifier: ^2.4.0
-        version: 2.4.0
+        specifier: ^2.5.0
+        version: 2.5.0
       '@scure/base':
         specifier: ^2.4.0
         version: 2.4.0
@@ -569,6 +569,10 @@ packages:
 
   '@noble/hashes@2.4.0':
     resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
+    engines: {node: '>= 20.19.0'}
+
+  '@noble/hashes@2.5.0':
+    resolution: {integrity: sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==}
     engines: {node: '>= 20.19.0'}
 
   '@oxc-project/types@0.160.0':
@@ -1892,6 +1896,8 @@ snapshots:
   '@noble/hashes@1.8.0': {}
 
   '@noble/hashes@2.4.0': {}
+
+  '@noble/hashes@2.5.0': {}
 
   '@oxc-project/types@0.160.0': {}
 
