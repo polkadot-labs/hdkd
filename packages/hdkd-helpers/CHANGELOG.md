@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.36](https://github.com/polkadot-labs/hdkd/compare/hdkd-helpers-v0.0.35...hdkd-helpers-v0.0.36) (2026-12-13)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump @noble/curves from 2.4.0 to 2.5.0 ([#1107](https://github.com/polkadot-labs/hdkd/issues/1107)) ([ddf144f](https://github.com/polkadot-labs/hdkd/commit/ddf144f01d812e5547032b09e4baccd449a59ef8))
+
 ## [0.0.35](https://github.com/polkadot-labs/hdkd/compare/hdkd-helpers-v0.0.34...hdkd-helpers-v0.0.35) (2026-12-10)
 
 
