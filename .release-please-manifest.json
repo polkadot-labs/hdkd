@@ -1,5 +1,5 @@
 {
   "packages/hdkd": "0.0.34",
-  "packages/hdkd-helpers": "0.0.36",
+  "packages/hdkd-helpers": "0.0.37",
   "packages/schnorrkel-wasm": "0.0.10"
 }

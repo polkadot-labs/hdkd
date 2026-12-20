@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.37](https://github.com/polkadot-labs/hdkd/compare/hdkd-helpers-v0.0.36...hdkd-helpers-v0.0.37) (2026-12-20)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump @scure/base from 2.4.0 to 2.5.1 ([#1110](https://github.com/polkadot-labs/hdkd/issues/1110)) ([7245bc4](https://github.com/polkadot-labs/hdkd/commit/7245bc427b8c550b621310a18dbe5b595e1a6456))
+* **deps:** bump @scure/sr25519 from 2.4.0 to 2.5.0 ([#1109](https://github.com/polkadot-labs/hdkd/issues/1109)) ([fdc3655](https://github.com/polkadot-labs/hdkd/commit/fdc3655325b826af3a67dbfe6266e33766760246))
+
 ## [0.0.36](https://github.com/polkadot-labs/hdkd/compare/hdkd-helpers-v0.0.35...hdkd-helpers-v0.0.36) (2026-12-13)
 
 
